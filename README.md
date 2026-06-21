@@ -1,6 +1,6 @@
 ## Live page
 
-https://mariiamariiamariya.github.io/goit-markup-hw-01/
+https://mariiamariiamariya.github.io/goit-markup-hw-02/
 
 ## Technologies
 
@@ -9,18 +9,7 @@ https://mariiamariiamariya.github.io/goit-markup-hw-01/
 - GitHub Pages
 
 ## Project structure
-
+- `css/` - styles
 - `index.html` — main page markup
 - `images/` — project images
 
-## Project structure 
-
-project/
-├── index.html
-├── .gitignore
-├── README.md
-└── images/
-    ├── mark-guerrero.jpg
-    ├── tom-ford.jpg
-    ├── camila-garcia.jpg
-    └── daniel-wilson.jpg
